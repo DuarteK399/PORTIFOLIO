@@ -1,0 +1,193 @@
+/* ===== RESET E VARIÁVEIS ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Paleta de Verdes */
+    --verde-escuro: #1a4d2e;
+    --verde-principal: #2d6a4f;
+    --verde-medio: #40916c;
+    --verde-claro: #52b788;
+    --verde-suave: #74c69d;
+    --verde-pastel: #95d5b2;
+    --creme: #f1faee;
+    --branco: #ffffff;
+    --texto-escuro: #1b4332;
+}
+
+/* ===== ESTILOS GERAIS ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--texto-escuro);
+    background: linear-gradient(135deg, var(--creme) 0%, var(--verde-pastel) 100%);
+    min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, var(--verde-escuro) 0%, var(--verde-principal) 100%);
+    color: var(--branco);
+    text-align: center;
+    padding: 3rem 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+/* ===== HEADER COM FOTO ===== */
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid var(--verde-claro);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.1);
+    border-color: var(--verde-suave);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    letter-spacing: 1px;
+}
+
+/* ===== MAIN ===== */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 2rem 3rem;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    background: var(--branco);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px rgba(45, 106, 79, 0.15);
+    border-left: 5px solid var(--verde-medio);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(45, 106, 79, 0.25);
+}
+
+/* ===== TÍTULOS ===== */
+h2 {
+    color: var(--verde-escuro);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    border-bottom: 3px solid var(--verde-claro);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+/* ===== PARÁGRAFOS ===== */
+p {
+    color: var(--texto-escuro);
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+/* ===== LISTA DE PROJETOS ===== */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    background: var(--verde-pastel);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--verde-medio);
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    background: var(--verde-suave);
+    transform: translateX(10px);
+}
+
+li strong {
+    color: var(--verde-escuro);
+    font-size: 1.1rem;
+}
+
+/* ===== LINKS ===== */
+a {
+    color: var(--verde-principal);
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: var(--verde-escuro);
+    border-bottom: 2px solid var(--verde-escuro);
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .profile-img {
+        width: 120px;
+        height: 120px;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    section {
+        padding: 1.5rem;
+    }
+    
+    main {
+        padding: 0 1rem 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 2rem 1rem;
+    }
+    
+    .profile-img {
+        width: 100px;
+        height: 100px;
+    }
+    
+    header h1 {
+        font-size: 1.5rem;
+    }
+}
